@@ -1,0 +1,1 @@
+added jobs to the sql database by post requst and insert query
