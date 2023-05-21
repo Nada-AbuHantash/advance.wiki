@@ -1,0 +1,1 @@
+add the cv the url '/www.linkedin.com/addCv'
